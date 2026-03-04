@@ -1,11 +1,12 @@
 {
   "bytes": 33837,
   "count_of_rows": 720,
-  "hash": "44d0cade278245d89d17c2add67dea93",
+  "hash": "68fd94b51b70f50d283d972426a45c5e",
   "name": "gva",
   "profile": "data-package",
   "resources": [
     {
+      "bytes": 33837,
       "dialect": {
         "caseSensitiveHeader": false,
         "delimiter": ",",
@@ -17,7 +18,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "mediatype": "text/xls",
+      "hash": "30026981afba2ec21e4b655a34c9a4cc",
       "name": "gva",
       "path": "data/gva.csv",
       "profile": "tabular-data-resource",
