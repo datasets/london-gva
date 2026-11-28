@@ -56,5 +56,9 @@
       }
     }
   ],
-  "title": "London Gross Value Added (GVA)"
+  "title": "London Gross Value Added (GVA)",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2019-02-20"
+  }
 }

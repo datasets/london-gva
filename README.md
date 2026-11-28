@@ -2,6 +2,8 @@
 
 London GVA - is an dataset scraped from [LondonData](https://data.london.gov.uk/) website.
 
+This is a frozen snapshot and is no longer updated: the London Datastore source file (NUTS3 GVA per head to 2014) has not been revised since 2015.
+
 ### Data
 Is in two files gva.csv and gva-per-capita.csv it presents London borought with they GVA (Gross Value Added) through 1997-2014 and they value per capita from 1997-2014.
 

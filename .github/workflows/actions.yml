@@ -1,8 +1,6 @@
 name: Update london-gva dataset
 
 on:
-  schedule:
-    - cron: '0 3 1 * *'
   workflow_dispatch:
 
 permissions:
