@@ -1,11 +1,11 @@
 <a className="gh-badge" href="https://datahub.io/core/london-gva"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-London GVA - is an dataset scraped from [LondonData](https://data.london.gov.uk/) website.
+Camden and the City of London produced about £264,000 of output per resident in 2014, more than ten times the UK average of £25,000. Gross value added per head for London's areas and the UK's regions, 1997 to 2014, from the London Datastore.
 
 This is a frozen snapshot and is no longer updated: the London Datastore source file (NUTS3 GVA per head to 2014) has not been revised since 2015.
 
 ### Data
-Is in two files gva.csv and gva-per-capita.csv it presents London borought with they GVA (Gross Value Added) through 1997-2014 and they value per capita from 1997-2014.
+One file, `data/gva.csv`: gross value added (GVA) per head in pounds for the UK, England, the UK's regions, London's five sub-regions and its 21 local areas (NUTS3; some combine boroughs), 1997 to 2014.
 
 ### Preparation
 

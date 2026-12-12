@@ -56,9 +56,127 @@
       }
     }
   ],
-  "title": "London Gross Value Added (GVA)",
+  "title": "London Economic Output per Head (GVA) by Area",
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2019-02-20"
-  }
+  },
+  "description": "Camden and the City of London produced about £264,000 of output per resident in 2014, more than ten times the UK average of £25,000. Gross value added per head for London's areas and the UK's regions, 1997 to 2014, from the London Datastore.",
+  "views": [
+    {
+      "name": "gva-per-head-london-areas-2014",
+      "title": "Camden and the City produce over ten times the UK's output per head",
+      "description": "Gross value added per head of resident population, 2014, for London's 21 local areas (some combine boroughs). Dashed line: UK average.",
+      "resources": [
+        "gva"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 520,
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum['NUTS level'] == 'NUTS3' && datum.Year == '01-01-2014'"
+              },
+              {
+                "calculate": "toNumber(datum.Value)/1000",
+                "as": "gva_k"
+              }
+            ],
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "Region name",
+                "type": "nominal",
+                "sort": "-x",
+                "axis": {
+                  "title": null,
+                  "labelLimit": 260
+                }
+              },
+              "x": {
+                "field": "gva_k",
+                "type": "quantitative",
+                "axis": {
+                  "title": "GVA per head, 2014 (£ thousands)"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Region name",
+                  "type": "nominal",
+                  "title": "Area"
+                },
+                {
+                  "field": "gva_k",
+                  "type": "quantitative",
+                  "format": ",.1f",
+                  "title": "GVA per head (£ thousands)"
+                }
+              ]
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "uk": 24.958,
+                  "label": "UK average: £25,000"
+                }
+              ]
+            },
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                4,
+                4
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "uk",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "uk": 24.958,
+                  "label": "UK average: £25,000"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "dy": -8,
+              "color": "#555",
+              "fontSize": 11
+            },
+            "encoding": {
+              "x": {
+                "field": "uk",
+                "type": "quantitative"
+              },
+              "y": {
+                "value": 0
+              },
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
