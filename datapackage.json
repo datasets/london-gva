@@ -51,7 +51,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "name": "gva",
+      "name": "gva-older-series",
       "path": "data/gva.csv",
       "profile": "tabular-data-resource",
       "schema": {
