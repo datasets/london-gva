@@ -1,12 +1,45 @@
 {
-  "bytes": 33837,
-  "count_of_rows": 720,
-  "hash": "68fd94b51b70f50d283d972426a45c5e",
   "name": "gva",
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 33837,
+      "name": "gdp-per-head",
+      "path": "data/gdp-per-head.csv",
+      "title": "GDP per head, 1998 to 2024",
+      "description": "Pounds per resident at the prices of each year, for the UK, England, its nations and regions, and London's five sub-regions and 21 local areas. 2024 is provisional.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "ITL level",
+            "type": "string",
+            "description": "UK, Other (England), ITL1 (nation or region), ITL2 (London sub-region) or ITL3 (local area)"
+          },
+          {
+            "name": "ITL code",
+            "type": "string",
+            "description": "Area code used by the Office for National Statistics"
+          },
+          {
+            "name": "Region name",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "GDP per head",
+            "type": "integer",
+            "description": "Gross domestic product per resident, pounds, at the prices of the year"
+          }
+        ]
+      }
+    },
+    {
       "dialect": {
         "caseSensitiveHeader": false,
         "delimiter": ",",
@@ -18,7 +51,6 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "30026981afba2ec21e4b655a34c9a4cc",
       "name": "gva",
       "path": "data/gva.csv",
       "profile": "tabular-data-resource",
@@ -27,7 +59,8 @@
           {
             "format": "default",
             "name": "NUTS level",
-            "type": "string"
+            "type": "string",
+            "description": "UK, Other (England), NUTS1 (nation or region), NUTS2 (London sub-region) or NUTS3 (local area)"
           },
           {
             "format": "default",
@@ -42,33 +75,37 @@
           {
             "format": "default",
             "name": "Year",
-            "type": "any"
+            "type": "any",
+            "description": "The year, written as 1 January (day-month-year)"
           },
           {
             "format": "default",
             "name": "Value",
-            "type": "any"
+            "type": "integer",
+            "description": "Gross value added per resident, pounds, at the prices of the year"
           }
         ],
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "Older series: gross value added per head, 1997 to 2014",
+      "description": "The 2015 edition, in pounds per resident. An earlier measure with some different area boundaries; do not join it to the newer file."
     }
   ],
-  "title": "London Economic Output per Head (GVA) by Area",
+  "title": "London Economic Output per Head by Area",
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2019-02-20"
+    "snapshot": "2026-12-26"
   },
-  "description": "Camden and the City of London produced about £264,000 of output per resident in 2014, more than ten times the UK average of £25,000. Gross value added per head for London's areas and the UK's regions, 1997 to 2014, from the London Datastore.",
+  "description": "Westminster and the City of London produced about £965,000 of output per resident in 2024, 23 times the UK average of £42,000, because so many people who work there live elsewhere. GDP per head for London's areas and the UK's regions, 1998 to 2024, from the Office for National Statistics.",
   "views": [
     {
-      "name": "gva-per-head-london-areas-2014",
-      "title": "Camden and the City produce over ten times the UK's output per head",
-      "description": "Gross value added per head of resident population, 2014, for London's 21 local areas (some combine boroughs). Dashed line: UK average.",
+      "name": "gdp-per-head-london-areas-2024",
+      "title": "Westminster and the City produce 23 times the UK's output per resident",
+      "description": "GDP per resident, 2024, for London's 21 local areas (some combine boroughs). Output is counted where people work, so areas full of commuters rank high. Dashed line: UK average.",
       "resources": [
-        "gva"
+        "gdp-per-head"
       ],
       "specType": "vega-lite",
       "spec": {
@@ -78,11 +115,11 @@
           {
             "transform": [
               {
-                "filter": "datum['NUTS level'] == 'NUTS3' && datum.Year == '01-01-2014'"
+                "filter": "datum['ITL level'] == 'ITL3' && toNumber(datum.Year) == 2024"
               },
               {
-                "calculate": "toNumber(datum.Value)/1000",
-                "as": "gva_k"
+                "calculate": "toNumber(datum['GDP per head'])/1000",
+                "as": "gdp_k"
               }
             ],
             "mark": {
@@ -100,10 +137,10 @@
                 }
               },
               "x": {
-                "field": "gva_k",
+                "field": "gdp_k",
                 "type": "quantitative",
                 "axis": {
-                  "title": "GVA per head, 2014 (£ thousands)"
+                  "title": "GDP per resident, 2024 (£ thousands)"
                 }
               },
               "tooltip": [
@@ -113,10 +150,10 @@
                   "title": "Area"
                 },
                 {
-                  "field": "gva_k",
+                  "field": "gdp_k",
                   "type": "quantitative",
                   "format": ",.1f",
-                  "title": "GVA per head (£ thousands)"
+                  "title": "GDP per resident (£ thousands)"
                 }
               ]
             }
@@ -125,8 +162,8 @@
             "data": {
               "values": [
                 {
-                  "uk": 24.958,
-                  "label": "UK average: £25,000"
+                  "uk": 41.627,
+                  "label": "UK average: £42,000"
                 }
               ]
             },
@@ -149,8 +186,8 @@
             "data": {
               "values": [
                 {
-                  "uk": 24.958,
-                  "label": "UK average: £25,000"
+                  "uk": 41.627,
+                  "label": "UK average: £42,000"
                 }
               ]
             },
@@ -177,6 +214,23 @@
           }
         ]
       }
+    }
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office for National Statistics, Regional gross domestic product: all ITL regions, 1998 to 2024 (table 7)",
+      "path": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/regionalgrossdomesticproductallnutslevelregions"
+    },
+    {
+      "title": "London Datastore, regional gross value added to 2014 (older series)",
+      "path": "https://data.london.gov.uk/download/gross-value-added-and-gross-disposable-household-income/922c4abe-d75e-4c58-b6ed-9dace9f933a3/GVA-GDHI-nuts3-regions-uk.xls"
     }
   ]
 }

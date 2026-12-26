@@ -1,0 +1,1081 @@
+ITL level,ITL code,Region name,Year,GDP per head
+UK,UK,United Kingdom,1998,17149
+UK,UK,United Kingdom,1999,17837
+UK,UK,United Kingdom,2000,18761
+UK,UK,United Kingdom,2001,19463
+UK,UK,United Kingdom,2002,20124
+UK,UK,United Kingdom,2003,21170
+UK,UK,United Kingdom,2004,22137
+UK,UK,United Kingdom,2005,23227
+UK,UK,United Kingdom,2006,24300
+UK,UK,United Kingdom,2007,25306
+UK,UK,United Kingdom,2008,25916
+UK,UK,United Kingdom,2009,25046
+UK,UK,United Kingdom,2010,25747
+UK,UK,United Kingdom,2011,26388
+UK,UK,United Kingdom,2012,27024
+UK,UK,United Kingdom,2013,27894
+UK,UK,United Kingdom,2014,29017
+UK,UK,United Kingdom,2015,29622
+UK,UK,United Kingdom,2016,30558
+UK,UK,United Kingdom,2017,31793
+UK,UK,United Kingdom,2018,32760
+UK,UK,United Kingdom,2019,33814
+UK,UK,United Kingdom,2020,31836
+UK,UK,United Kingdom,2021,34678
+UK,UK,United Kingdom,2022,38159
+UK,UK,United Kingdom,2023,40162
+UK,UK,United Kingdom,2024,41627
+Other,TLB,England,1998,17467
+Other,TLB,England,1999,18186
+Other,TLB,England,2000,19003
+Other,TLB,England,2001,19708
+Other,TLB,England,2002,20434
+Other,TLB,England,2003,21472
+Other,TLB,England,2004,22407
+Other,TLB,England,2005,23474
+Other,TLB,England,2006,24509
+Other,TLB,England,2007,25593
+Other,TLB,England,2008,26141
+Other,TLB,England,2009,25371
+Other,TLB,England,2010,26050
+Other,TLB,England,2011,26636
+Other,TLB,England,2012,27324
+Other,TLB,England,2013,28216
+Other,TLB,England,2014,29441
+Other,TLB,England,2015,30224
+Other,TLB,England,2016,31206
+Other,TLB,England,2017,32396
+Other,TLB,England,2018,33299
+Other,TLB,England,2019,34392
+Other,TLB,England,2020,32466
+Other,TLB,England,2021,35257
+Other,TLB,England,2022,38541
+Other,TLB,England,2023,40658
+Other,TLB,England,2024,42171
+ITL1,TLC,North East,1998,12826
+ITL1,TLC,North East,1999,13146
+ITL1,TLC,North East,2000,13612
+ITL1,TLC,North East,2001,14222
+ITL1,TLC,North East,2002,15093
+ITL1,TLC,North East,2003,15935
+ITL1,TLC,North East,2004,17190
+ITL1,TLC,North East,2005,17908
+ITL1,TLC,North East,2006,18799
+ITL1,TLC,North East,2007,19214
+ITL1,TLC,North East,2008,19626
+ITL1,TLC,North East,2009,19330
+ITL1,TLC,North East,2010,19725
+ITL1,TLC,North East,2011,20240
+ITL1,TLC,North East,2012,20730
+ITL1,TLC,North East,2013,21046
+ITL1,TLC,North East,2014,21686
+ITL1,TLC,North East,2015,22365
+ITL1,TLC,North East,2016,22754
+ITL1,TLC,North East,2017,23382
+ITL1,TLC,North East,2018,23902
+ITL1,TLC,North East,2019,24873
+ITL1,TLC,North East,2020,23151
+ITL1,TLC,North East,2021,25241
+ITL1,TLC,North East,2022,27239
+ITL1,TLC,North East,2023,28837
+ITL1,TLC,North East,2024,29957
+ITL1,TLD,North West,1998,14692
+ITL1,TLD,North West,1999,15470
+ITL1,TLD,North West,2000,15878
+ITL1,TLD,North West,2001,16779
+ITL1,TLD,North West,2002,17499
+ITL1,TLD,North West,2003,18414
+ITL1,TLD,North West,2004,19397
+ITL1,TLD,North West,2005,20255
+ITL1,TLD,North West,2006,21256
+ITL1,TLD,North West,2007,21981
+ITL1,TLD,North West,2008,22348
+ITL1,TLD,North West,2009,22009
+ITL1,TLD,North West,2010,22579
+ITL1,TLD,North West,2011,22903
+ITL1,TLD,North West,2012,23546
+ITL1,TLD,North West,2013,24307
+ITL1,TLD,North West,2014,25192
+ITL1,TLD,North West,2015,25956
+ITL1,TLD,North West,2016,26700
+ITL1,TLD,North West,2017,27794
+ITL1,TLD,North West,2018,28408
+ITL1,TLD,North West,2019,29512
+ITL1,TLD,North West,2020,28494
+ITL1,TLD,North West,2021,30621
+ITL1,TLD,North West,2022,34009
+ITL1,TLD,North West,2023,35558
+ITL1,TLD,North West,2024,36926
+ITL1,TLE,Yorkshire and The Humber,1998,14305
+ITL1,TLE,Yorkshire and The Humber,1999,14806
+ITL1,TLE,Yorkshire and The Humber,2000,15319
+ITL1,TLE,Yorkshire and The Humber,2001,15979
+ITL1,TLE,Yorkshire and The Humber,2002,16740
+ITL1,TLE,Yorkshire and The Humber,2003,17773
+ITL1,TLE,Yorkshire and The Humber,2004,18685
+ITL1,TLE,Yorkshire and The Humber,2005,19422
+ITL1,TLE,Yorkshire and The Humber,2006,20271
+ITL1,TLE,Yorkshire and The Humber,2007,21266
+ITL1,TLE,Yorkshire and The Humber,2008,21376
+ITL1,TLE,Yorkshire and The Humber,2009,20727
+ITL1,TLE,Yorkshire and The Humber,2010,20961
+ITL1,TLE,Yorkshire and The Humber,2011,21439
+ITL1,TLE,Yorkshire and The Humber,2012,21846
+ITL1,TLE,Yorkshire and The Humber,2013,22379
+ITL1,TLE,Yorkshire and The Humber,2014,23062
+ITL1,TLE,Yorkshire and The Humber,2015,23960
+ITL1,TLE,Yorkshire and The Humber,2016,24413
+ITL1,TLE,Yorkshire and The Humber,2017,25528
+ITL1,TLE,Yorkshire and The Humber,2018,26270
+ITL1,TLE,Yorkshire and The Humber,2019,27060
+ITL1,TLE,Yorkshire and The Humber,2020,25661
+ITL1,TLE,Yorkshire and The Humber,2021,28668
+ITL1,TLE,Yorkshire and The Humber,2022,31197
+ITL1,TLE,Yorkshire and The Humber,2023,32949
+ITL1,TLE,Yorkshire and The Humber,2024,34041
+ITL1,TLF,East Midlands,1998,14827
+ITL1,TLF,East Midlands,1999,15230
+ITL1,TLF,East Midlands,2000,15742
+ITL1,TLF,East Midlands,2001,16292
+ITL1,TLF,East Midlands,2002,16821
+ITL1,TLF,East Midlands,2003,17535
+ITL1,TLF,East Midlands,2004,18235
+ITL1,TLF,East Midlands,2005,19040
+ITL1,TLF,East Midlands,2006,19908
+ITL1,TLF,East Midlands,2007,20604
+ITL1,TLF,East Midlands,2008,21156
+ITL1,TLF,East Midlands,2009,20356
+ITL1,TLF,East Midlands,2010,21056
+ITL1,TLF,East Midlands,2011,21452
+ITL1,TLF,East Midlands,2012,22040
+ITL1,TLF,East Midlands,2013,22784
+ITL1,TLF,East Midlands,2014,23550
+ITL1,TLF,East Midlands,2015,24046
+ITL1,TLF,East Midlands,2016,24509
+ITL1,TLF,East Midlands,2017,25227
+ITL1,TLF,East Midlands,2018,26177
+ITL1,TLF,East Midlands,2019,26865
+ITL1,TLF,East Midlands,2020,25720
+ITL1,TLF,East Midlands,2021,28012
+ITL1,TLF,East Midlands,2022,30052
+ITL1,TLF,East Midlands,2023,31012
+ITL1,TLF,East Midlands,2024,32064
+ITL1,TLG,West Midlands,1998,15058
+ITL1,TLG,West Midlands,1999,15572
+ITL1,TLG,West Midlands,2000,16056
+ITL1,TLG,West Midlands,2001,16604
+ITL1,TLG,West Midlands,2002,17110
+ITL1,TLG,West Midlands,2003,17893
+ITL1,TLG,West Midlands,2004,18700
+ITL1,TLG,West Midlands,2005,19415
+ITL1,TLG,West Midlands,2006,19999
+ITL1,TLG,West Midlands,2007,20519
+ITL1,TLG,West Midlands,2008,20969
+ITL1,TLG,West Midlands,2009,20150
+ITL1,TLG,West Midlands,2010,20813
+ITL1,TLG,West Midlands,2011,21460
+ITL1,TLG,West Midlands,2012,22014
+ITL1,TLG,West Midlands,2013,22830
+ITL1,TLG,West Midlands,2014,23754
+ITL1,TLG,West Midlands,2015,24381
+ITL1,TLG,West Midlands,2016,25321
+ITL1,TLG,West Midlands,2017,26344
+ITL1,TLG,West Midlands,2018,27025
+ITL1,TLG,West Midlands,2019,27518
+ITL1,TLG,West Midlands,2020,25699
+ITL1,TLG,West Midlands,2021,28150
+ITL1,TLG,West Midlands,2022,30604
+ITL1,TLG,West Midlands,2023,32781
+ITL1,TLG,West Midlands,2024,33969
+ITL1,TLH,East,1998,16325
+ITL1,TLH,East,1999,16908
+ITL1,TLH,East,2000,17689
+ITL1,TLH,East,2001,18531
+ITL1,TLH,East,2002,19107
+ITL1,TLH,East,2003,20174
+ITL1,TLH,East,2004,20755
+ITL1,TLH,East,2005,21722
+ITL1,TLH,East,2006,22653
+ITL1,TLH,East,2007,23362
+ITL1,TLH,East,2008,23854
+ITL1,TLH,East,2009,22993
+ITL1,TLH,East,2010,23244
+ITL1,TLH,East,2011,23431
+ITL1,TLH,East,2012,23989
+ITL1,TLH,East,2013,24799
+ITL1,TLH,East,2014,25956
+ITL1,TLH,East,2015,26869
+ITL1,TLH,East,2016,27823
+ITL1,TLH,East,2017,29450
+ITL1,TLH,East,2018,29989
+ITL1,TLH,East,2019,31071
+ITL1,TLH,East,2020,28978
+ITL1,TLH,East,2021,31768
+ITL1,TLH,East,2022,34137
+ITL1,TLH,East,2023,35778
+ITL1,TLH,East,2024,36942
+ITL1,TLI,London,1998,27756
+ITL1,TLI,London,1999,28947
+ITL1,TLI,London,2000,30854
+ITL1,TLI,London,2001,31394
+ITL1,TLI,London,2002,32309
+ITL1,TLI,London,2003,34075
+ITL1,TLI,London,2004,35627
+ITL1,TLI,London,2005,37903
+ITL1,TLI,London,2006,39796
+ITL1,TLI,London,2007,42717
+ITL1,TLI,London,2008,43017
+ITL1,TLI,London,2009,41437
+ITL1,TLI,London,2010,42763
+ITL1,TLI,London,2011,43898
+ITL1,TLI,London,2012,44957
+ITL1,TLI,London,2013,46654
+ITL1,TLI,London,2014,49277
+ITL1,TLI,London,2015,50285
+ITL1,TLI,London,2016,52865
+ITL1,TLI,London,2017,54614
+ITL1,TLI,London,2018,56346
+ITL1,TLI,London,2019,57663
+ITL1,TLI,London,2020,53374
+ITL1,TLI,London,2021,58326
+ITL1,TLI,London,2022,65851
+ITL1,TLI,London,2023,69427
+ITL1,TLI,London,2024,72201
+ITL2,TLI3,Inner London - West,1998,79353
+ITL2,TLI3,Inner London - West,1999,81407
+ITL2,TLI3,Inner London - West,2000,87082
+ITL2,TLI3,Inner London - West,2001,86628
+ITL2,TLI3,Inner London - West,2002,88790
+ITL2,TLI3,Inner London - West,2003,93708
+ITL2,TLI3,Inner London - West,2004,98382
+ITL2,TLI3,Inner London - West,2005,106015
+ITL2,TLI3,Inner London - West,2006,112650
+ITL2,TLI3,Inner London - West,2007,124237
+ITL2,TLI3,Inner London - West,2008,126896
+ITL2,TLI3,Inner London - West,2009,126419
+ITL2,TLI3,Inner London - West,2010,132231
+ITL2,TLI3,Inner London - West,2011,135636
+ITL2,TLI3,Inner London - West,2012,140201
+ITL2,TLI3,Inner London - West,2013,148863
+ITL2,TLI3,Inner London - West,2014,160163
+ITL2,TLI3,Inner London - West,2015,164536
+ITL2,TLI3,Inner London - West,2016,179776
+ITL2,TLI3,Inner London - West,2017,188684
+ITL2,TLI3,Inner London - West,2018,197967
+ITL2,TLI3,Inner London - West,2019,205853
+ITL2,TLI3,Inner London - West,2020,199145
+ITL2,TLI3,Inner London - West,2021,223497
+ITL2,TLI3,Inner London - West,2022,245658
+ITL2,TLI3,Inner London - West,2023,259326
+ITL2,TLI3,Inner London - West,2024,269015
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,1998,27852
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,1999,28961
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2000,30040
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2001,30324
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2002,30992
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2003,32339
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2004,33964
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2005,35414
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2006,36356
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2007,40149
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2008,42934
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2009,40734
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2010,41947
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2011,44775
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2012,48976
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2013,52241
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2014,57423
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2015,59317
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2016,60549
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2017,64787
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2018,67627
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2019,69345
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2020,63607
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2021,66407
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2022,76011
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2023,80395
+ITL3,TLI33,Kensington & Chelsea and Hammersmith & Fulham,2024,81990
+ITL3,TLI34,Wandsworth,1998,13543
+ITL3,TLI34,Wandsworth,1999,14571
+ITL3,TLI34,Wandsworth,2000,15342
+ITL3,TLI34,Wandsworth,2001,16020
+ITL3,TLI34,Wandsworth,2002,16538
+ITL3,TLI34,Wandsworth,2003,17136
+ITL3,TLI34,Wandsworth,2004,17724
+ITL3,TLI34,Wandsworth,2005,18617
+ITL3,TLI34,Wandsworth,2006,19195
+ITL3,TLI34,Wandsworth,2007,20627
+ITL3,TLI34,Wandsworth,2008,21021
+ITL3,TLI34,Wandsworth,2009,19634
+ITL3,TLI34,Wandsworth,2010,19967
+ITL3,TLI34,Wandsworth,2011,20777
+ITL3,TLI34,Wandsworth,2012,22378
+ITL3,TLI34,Wandsworth,2013,22837
+ITL3,TLI34,Wandsworth,2014,24660
+ITL3,TLI34,Wandsworth,2015,26587
+ITL3,TLI34,Wandsworth,2016,26743
+ITL3,TLI34,Wandsworth,2017,25877
+ITL3,TLI34,Wandsworth,2018,26601
+ITL3,TLI34,Wandsworth,2019,26531
+ITL3,TLI34,Wandsworth,2020,25093
+ITL3,TLI34,Wandsworth,2021,26694
+ITL3,TLI34,Wandsworth,2022,30503
+ITL3,TLI34,Wandsworth,2023,31154
+ITL3,TLI34,Wandsworth,2024,33336
+ITL3,TLI35,Westminster and City of London,1998,272267
+ITL3,TLI35,Westminster and City of London,1999,276353
+ITL3,TLI35,Westminster and City of London,2000,295537
+ITL3,TLI35,Westminster and City of London,2001,289467
+ITL3,TLI35,Westminster and City of London,2002,294517
+ITL3,TLI35,Westminster and City of London,2003,309249
+ITL3,TLI35,Westminster and City of London,2004,322281
+ITL3,TLI35,Westminster and City of London,2005,345321
+ITL3,TLI35,Westminster and City of London,2006,372973
+ITL3,TLI35,Westminster and City of London,2007,416967
+ITL3,TLI35,Westminster and City of London,2008,425129
+ITL3,TLI35,Westminster and City of London,2009,435996
+ITL3,TLI35,Westminster and City of London,2010,460801
+ITL3,TLI35,Westminster and City of London,2011,469267
+ITL3,TLI35,Westminster and City of London,2012,480435
+ITL3,TLI35,Westminster and City of London,2013,520232
+ITL3,TLI35,Westminster and City of London,2014,556434
+ITL3,TLI35,Westminster and City of London,2015,553211
+ITL3,TLI35,Westminster and City of London,2016,616829
+ITL3,TLI35,Westminster and City of London,2017,655698
+ITL3,TLI35,Westminster and City of London,2018,693285
+ITL3,TLI35,Westminster and City of London,2019,730614
+ITL3,TLI35,Westminster and City of London,2020,735195
+ITL3,TLI35,Westminster and City of London,2021,820819
+ITL3,TLI35,Westminster and City of London,2022,885423
+ITL3,TLI35,Westminster and City of London,2023,933682
+ITL3,TLI35,Westminster and City of London,2024,964710
+ITL3,TLI36,Camden,1998,56664
+ITL3,TLI36,Camden,1999,58544
+ITL3,TLI36,Camden,2000,61520
+ITL3,TLI36,Camden,2001,62538
+ITL3,TLI36,Camden,2002,64096
+ITL3,TLI36,Camden,2003,68494
+ITL3,TLI36,Camden,2004,72351
+ITL3,TLI36,Camden,2005,76514
+ITL3,TLI36,Camden,2006,79056
+ITL3,TLI36,Camden,2007,86053
+ITL3,TLI36,Camden,2008,90026
+ITL3,TLI36,Camden,2009,87839
+ITL3,TLI36,Camden,2010,90390
+ITL3,TLI36,Camden,2011,92776
+ITL3,TLI36,Camden,2012,97906
+ITL3,TLI36,Camden,2013,104028
+ITL3,TLI36,Camden,2014,117803
+ITL3,TLI36,Camden,2015,136288
+ITL3,TLI36,Camden,2016,152417
+ITL3,TLI36,Camden,2017,158874
+ITL3,TLI36,Camden,2018,164601
+ITL3,TLI36,Camden,2019,168118
+ITL3,TLI36,Camden,2020,144705
+ITL3,TLI36,Camden,2021,166616
+ITL3,TLI36,Camden,2022,181668
+ITL3,TLI36,Camden,2023,188886
+ITL3,TLI36,Camden,2024,201208
+ITL2,TLI4,Inner London - East,1998,24174
+ITL2,TLI4,Inner London - East,1999,25070
+ITL2,TLI4,Inner London - East,2000,27183
+ITL2,TLI4,Inner London - East,2001,27793
+ITL2,TLI4,Inner London - East,2002,28535
+ITL2,TLI4,Inner London - East,2003,30196
+ITL2,TLI4,Inner London - East,2004,31827
+ITL2,TLI4,Inner London - East,2005,34255
+ITL2,TLI4,Inner London - East,2006,35632
+ITL2,TLI4,Inner London - East,2007,38531
+ITL2,TLI4,Inner London - East,2008,39428
+ITL2,TLI4,Inner London - East,2009,38624
+ITL2,TLI4,Inner London - East,2010,39926
+ITL2,TLI4,Inner London - East,2011,42047
+ITL2,TLI4,Inner London - East,2012,42178
+ITL2,TLI4,Inner London - East,2013,42980
+ITL2,TLI4,Inner London - East,2014,45055
+ITL2,TLI4,Inner London - East,2015,46033
+ITL2,TLI4,Inner London - East,2016,47623
+ITL2,TLI4,Inner London - East,2017,49702
+ITL2,TLI4,Inner London - East,2018,50975
+ITL2,TLI4,Inner London - East,2019,51674
+ITL2,TLI4,Inner London - East,2020,48397
+ITL2,TLI4,Inner London - East,2021,52437
+ITL2,TLI4,Inner London - East,2022,61262
+ITL2,TLI4,Inner London - East,2023,64696
+ITL2,TLI4,Inner London - East,2024,68300
+ITL3,TLI41,Hackney and Newham,1998,13442
+ITL3,TLI41,Hackney and Newham,1999,13866
+ITL3,TLI41,Hackney and Newham,2000,14594
+ITL3,TLI41,Hackney and Newham,2001,15061
+ITL3,TLI41,Hackney and Newham,2002,15395
+ITL3,TLI41,Hackney and Newham,2003,16206
+ITL3,TLI41,Hackney and Newham,2004,16869
+ITL3,TLI41,Hackney and Newham,2005,17892
+ITL3,TLI41,Hackney and Newham,2006,18220
+ITL3,TLI41,Hackney and Newham,2007,19112
+ITL3,TLI41,Hackney and Newham,2008,19404
+ITL3,TLI41,Hackney and Newham,2009,18314
+ITL3,TLI41,Hackney and Newham,2010,18703
+ITL3,TLI41,Hackney and Newham,2011,19413
+ITL3,TLI41,Hackney and Newham,2012,20265
+ITL3,TLI41,Hackney and Newham,2013,20669
+ITL3,TLI41,Hackney and Newham,2014,21877
+ITL3,TLI41,Hackney and Newham,2015,22568
+ITL3,TLI41,Hackney and Newham,2016,23290
+ITL3,TLI41,Hackney and Newham,2017,24817
+ITL3,TLI41,Hackney and Newham,2018,26506
+ITL3,TLI41,Hackney and Newham,2019,28890
+ITL3,TLI41,Hackney and Newham,2020,27840
+ITL3,TLI41,Hackney and Newham,2021,31031
+ITL3,TLI41,Hackney and Newham,2022,35797
+ITL3,TLI41,Hackney and Newham,2023,38101
+ITL3,TLI41,Hackney and Newham,2024,40794
+ITL3,TLI42,Tower Hamlets,1998,69289
+ITL3,TLI42,Tower Hamlets,1999,69384
+ITL3,TLI42,Tower Hamlets,2000,76111
+ITL3,TLI42,Tower Hamlets,2001,75635
+ITL3,TLI42,Tower Hamlets,2002,76690
+ITL3,TLI42,Tower Hamlets,2003,81110
+ITL3,TLI42,Tower Hamlets,2004,86092
+ITL3,TLI42,Tower Hamlets,2005,95234
+ITL3,TLI42,Tower Hamlets,2006,102429
+ITL3,TLI42,Tower Hamlets,2007,110185
+ITL3,TLI42,Tower Hamlets,2008,111143
+ITL3,TLI42,Tower Hamlets,2009,111698
+ITL3,TLI42,Tower Hamlets,2010,112841
+ITL3,TLI42,Tower Hamlets,2011,118778
+ITL3,TLI42,Tower Hamlets,2012,112491
+ITL3,TLI42,Tower Hamlets,2013,114969
+ITL3,TLI42,Tower Hamlets,2014,119593
+ITL3,TLI42,Tower Hamlets,2015,118576
+ITL3,TLI42,Tower Hamlets,2016,123648
+ITL3,TLI42,Tower Hamlets,2017,131692
+ITL3,TLI42,Tower Hamlets,2018,126202
+ITL3,TLI42,Tower Hamlets,2019,121859
+ITL3,TLI42,Tower Hamlets,2020,117489
+ITL3,TLI42,Tower Hamlets,2021,119460
+ITL3,TLI42,Tower Hamlets,2022,132262
+ITL3,TLI42,Tower Hamlets,2023,143095
+ITL3,TLI42,Tower Hamlets,2024,148490
+ITL3,TLI43,Haringey and Islington,1998,24726
+ITL3,TLI43,Haringey and Islington,1999,26158
+ITL3,TLI43,Haringey and Islington,2000,28419
+ITL3,TLI43,Haringey and Islington,2001,29209
+ITL3,TLI43,Haringey and Islington,2002,29981
+ITL3,TLI43,Haringey and Islington,2003,31540
+ITL3,TLI43,Haringey and Islington,2004,33086
+ITL3,TLI43,Haringey and Islington,2005,34811
+ITL3,TLI43,Haringey and Islington,2006,35723
+ITL3,TLI43,Haringey and Islington,2007,38716
+ITL3,TLI43,Haringey and Islington,2008,39658
+ITL3,TLI43,Haringey and Islington,2009,38166
+ITL3,TLI43,Haringey and Islington,2010,39405
+ITL3,TLI43,Haringey and Islington,2011,40832
+ITL3,TLI43,Haringey and Islington,2012,41737
+ITL3,TLI43,Haringey and Islington,2013,43753
+ITL3,TLI43,Haringey and Islington,2014,46714
+ITL3,TLI43,Haringey and Islington,2015,48073
+ITL3,TLI43,Haringey and Islington,2016,48412
+ITL3,TLI43,Haringey and Islington,2017,49466
+ITL3,TLI43,Haringey and Islington,2018,52027
+ITL3,TLI43,Haringey and Islington,2019,52698
+ITL3,TLI43,Haringey and Islington,2020,48478
+ITL3,TLI43,Haringey and Islington,2021,54139
+ITL3,TLI43,Haringey and Islington,2022,65319
+ITL3,TLI43,Haringey and Islington,2023,66953
+ITL3,TLI43,Haringey and Islington,2024,71080
+ITL3,TLI44,Lewisham and Southwark,1998,18472
+ITL3,TLI44,Lewisham and Southwark,1999,19375
+ITL3,TLI44,Lewisham and Southwark,2000,21043
+ITL3,TLI44,Lewisham and Southwark,2001,21702
+ITL3,TLI44,Lewisham and Southwark,2002,22488
+ITL3,TLI44,Lewisham and Southwark,2003,23863
+ITL3,TLI44,Lewisham and Southwark,2004,25021
+ITL3,TLI44,Lewisham and Southwark,2005,26714
+ITL3,TLI44,Lewisham and Southwark,2006,27400
+ITL3,TLI44,Lewisham and Southwark,2007,29743
+ITL3,TLI44,Lewisham and Southwark,2008,30798
+ITL3,TLI44,Lewisham and Southwark,2009,30140
+ITL3,TLI44,Lewisham and Southwark,2010,31668
+ITL3,TLI44,Lewisham and Southwark,2011,34214
+ITL3,TLI44,Lewisham and Southwark,2012,35398
+ITL3,TLI44,Lewisham and Southwark,2013,35869
+ITL3,TLI44,Lewisham and Southwark,2014,35449
+ITL3,TLI44,Lewisham and Southwark,2015,37260
+ITL3,TLI44,Lewisham and Southwark,2016,38776
+ITL3,TLI44,Lewisham and Southwark,2017,39502
+ITL3,TLI44,Lewisham and Southwark,2018,42209
+ITL3,TLI44,Lewisham and Southwark,2019,43889
+ITL3,TLI44,Lewisham and Southwark,2020,40159
+ITL3,TLI44,Lewisham and Southwark,2021,42982
+ITL3,TLI44,Lewisham and Southwark,2022,48668
+ITL3,TLI44,Lewisham and Southwark,2023,52748
+ITL3,TLI44,Lewisham and Southwark,2024,55495
+ITL3,TLI45,Lambeth,1998,19273
+ITL3,TLI45,Lambeth,1999,20417
+ITL3,TLI45,Lambeth,2000,22051
+ITL3,TLI45,Lambeth,2001,23181
+ITL3,TLI45,Lambeth,2002,23614
+ITL3,TLI45,Lambeth,2003,25051
+ITL3,TLI45,Lambeth,2004,26350
+ITL3,TLI45,Lambeth,2005,28315
+ITL3,TLI45,Lambeth,2006,28593
+ITL3,TLI45,Lambeth,2007,31519
+ITL3,TLI45,Lambeth,2008,32934
+ITL3,TLI45,Lambeth,2009,31598
+ITL3,TLI45,Lambeth,2010,33843
+ITL3,TLI45,Lambeth,2011,35376
+ITL3,TLI45,Lambeth,2012,35931
+ITL3,TLI45,Lambeth,2013,33756
+ITL3,TLI45,Lambeth,2014,37837
+ITL3,TLI45,Lambeth,2015,38748
+ITL3,TLI45,Lambeth,2016,40267
+ITL3,TLI45,Lambeth,2017,41350
+ITL3,TLI45,Lambeth,2018,42555
+ITL3,TLI45,Lambeth,2019,42333
+ITL3,TLI45,Lambeth,2020,37516
+ITL3,TLI45,Lambeth,2021,43135
+ITL3,TLI45,Lambeth,2022,56249
+ITL3,TLI45,Lambeth,2023,56175
+ITL3,TLI45,Lambeth,2024,60604
+ITL2,TLI5,Outer London - East and North East,1998,14317
+ITL2,TLI5,Outer London - East and North East,1999,14943
+ITL2,TLI5,Outer London - East and North East,2000,15404
+ITL2,TLI5,Outer London - East and North East,2001,15845
+ITL2,TLI5,Outer London - East and North East,2002,16353
+ITL2,TLI5,Outer London - East and North East,2003,17223
+ITL2,TLI5,Outer London - East and North East,2004,17890
+ITL2,TLI5,Outer London - East and North East,2005,18577
+ITL2,TLI5,Outer London - East and North East,2006,19506
+ITL2,TLI5,Outer London - East and North East,2007,20271
+ITL2,TLI5,Outer London - East and North East,2008,20067
+ITL2,TLI5,Outer London - East and North East,2009,18311
+ITL2,TLI5,Outer London - East and North East,2010,19000
+ITL2,TLI5,Outer London - East and North East,2011,19121
+ITL2,TLI5,Outer London - East and North East,2012,19967
+ITL2,TLI5,Outer London - East and North East,2013,20667
+ITL2,TLI5,Outer London - East and North East,2014,21185
+ITL2,TLI5,Outer London - East and North East,2015,21617
+ITL2,TLI5,Outer London - East and North East,2016,21984
+ITL2,TLI5,Outer London - East and North East,2017,22118
+ITL2,TLI5,Outer London - East and North East,2018,22713
+ITL2,TLI5,Outer London - East and North East,2019,23133
+ITL2,TLI5,Outer London - East and North East,2020,20487
+ITL2,TLI5,Outer London - East and North East,2021,22713
+ITL2,TLI5,Outer London - East and North East,2022,25173
+ITL2,TLI5,Outer London - East and North East,2023,27251
+ITL2,TLI5,Outer London - East and North East,2024,28501
+ITL3,TLI51,Bexley and Greenwich,1998,15094
+ITL3,TLI51,Bexley and Greenwich,1999,15923
+ITL3,TLI51,Bexley and Greenwich,2000,16402
+ITL3,TLI51,Bexley and Greenwich,2001,16878
+ITL3,TLI51,Bexley and Greenwich,2002,17466
+ITL3,TLI51,Bexley and Greenwich,2003,18292
+ITL3,TLI51,Bexley and Greenwich,2004,18847
+ITL3,TLI51,Bexley and Greenwich,2005,19696
+ITL3,TLI51,Bexley and Greenwich,2006,20589
+ITL3,TLI51,Bexley and Greenwich,2007,21364
+ITL3,TLI51,Bexley and Greenwich,2008,21670
+ITL3,TLI51,Bexley and Greenwich,2009,20154
+ITL3,TLI51,Bexley and Greenwich,2010,20803
+ITL3,TLI51,Bexley and Greenwich,2011,21097
+ITL3,TLI51,Bexley and Greenwich,2012,21740
+ITL3,TLI51,Bexley and Greenwich,2013,22983
+ITL3,TLI51,Bexley and Greenwich,2014,23422
+ITL3,TLI51,Bexley and Greenwich,2015,23927
+ITL3,TLI51,Bexley and Greenwich,2016,24780
+ITL3,TLI51,Bexley and Greenwich,2017,24918
+ITL3,TLI51,Bexley and Greenwich,2018,25219
+ITL3,TLI51,Bexley and Greenwich,2019,26059
+ITL3,TLI51,Bexley and Greenwich,2020,22842
+ITL3,TLI51,Bexley and Greenwich,2021,24487
+ITL3,TLI51,Bexley and Greenwich,2022,26754
+ITL3,TLI51,Bexley and Greenwich,2023,28860
+ITL3,TLI51,Bexley and Greenwich,2024,29603
+ITL3,TLI52,Barking & Dagenham and Havering,1998,15606
+ITL3,TLI52,Barking & Dagenham and Havering,1999,15828
+ITL3,TLI52,Barking & Dagenham and Havering,2000,16168
+ITL3,TLI52,Barking & Dagenham and Havering,2001,16525
+ITL3,TLI52,Barking & Dagenham and Havering,2002,16818
+ITL3,TLI52,Barking & Dagenham and Havering,2003,17677
+ITL3,TLI52,Barking & Dagenham and Havering,2004,18366
+ITL3,TLI52,Barking & Dagenham and Havering,2005,18963
+ITL3,TLI52,Barking & Dagenham and Havering,2006,20159
+ITL3,TLI52,Barking & Dagenham and Havering,2007,21108
+ITL3,TLI52,Barking & Dagenham and Havering,2008,20849
+ITL3,TLI52,Barking & Dagenham and Havering,2009,18989
+ITL3,TLI52,Barking & Dagenham and Havering,2010,20072
+ITL3,TLI52,Barking & Dagenham and Havering,2011,20037
+ITL3,TLI52,Barking & Dagenham and Havering,2012,21027
+ITL3,TLI52,Barking & Dagenham and Havering,2013,21888
+ITL3,TLI52,Barking & Dagenham and Havering,2014,22386
+ITL3,TLI52,Barking & Dagenham and Havering,2015,22088
+ITL3,TLI52,Barking & Dagenham and Havering,2016,21982
+ITL3,TLI52,Barking & Dagenham and Havering,2017,21942
+ITL3,TLI52,Barking & Dagenham and Havering,2018,22516
+ITL3,TLI52,Barking & Dagenham and Havering,2019,22797
+ITL3,TLI52,Barking & Dagenham and Havering,2020,20212
+ITL3,TLI52,Barking & Dagenham and Havering,2021,23189
+ITL3,TLI52,Barking & Dagenham and Havering,2022,25811
+ITL3,TLI52,Barking & Dagenham and Havering,2023,27606
+ITL3,TLI52,Barking & Dagenham and Havering,2024,28678
+ITL3,TLI53,Redbridge and Waltham Forest,1998,11751
+ITL3,TLI53,Redbridge and Waltham Forest,1999,12442
+ITL3,TLI53,Redbridge and Waltham Forest,2000,12912
+ITL3,TLI53,Redbridge and Waltham Forest,2001,13308
+ITL3,TLI53,Redbridge and Waltham Forest,2002,13873
+ITL3,TLI53,Redbridge and Waltham Forest,2003,14603
+ITL3,TLI53,Redbridge and Waltham Forest,2004,15259
+ITL3,TLI53,Redbridge and Waltham Forest,2005,15852
+ITL3,TLI53,Redbridge and Waltham Forest,2006,16514
+ITL3,TLI53,Redbridge and Waltham Forest,2007,17005
+ITL3,TLI53,Redbridge and Waltham Forest,2008,16556
+ITL3,TLI53,Redbridge and Waltham Forest,2009,14951
+ITL3,TLI53,Redbridge and Waltham Forest,2010,15248
+ITL3,TLI53,Redbridge and Waltham Forest,2011,15409
+ITL3,TLI53,Redbridge and Waltham Forest,2012,16334
+ITL3,TLI53,Redbridge and Waltham Forest,2013,16525
+ITL3,TLI53,Redbridge and Waltham Forest,2014,16975
+ITL3,TLI53,Redbridge and Waltham Forest,2015,17648
+ITL3,TLI53,Redbridge and Waltham Forest,2016,17945
+ITL3,TLI53,Redbridge and Waltham Forest,2017,18246
+ITL3,TLI53,Redbridge and Waltham Forest,2018,18516
+ITL3,TLI53,Redbridge and Waltham Forest,2019,18501
+ITL3,TLI53,Redbridge and Waltham Forest,2020,16269
+ITL3,TLI53,Redbridge and Waltham Forest,2021,18255
+ITL3,TLI53,Redbridge and Waltham Forest,2022,20739
+ITL3,TLI53,Redbridge and Waltham Forest,2023,22772
+ITL3,TLI53,Redbridge and Waltham Forest,2024,24727
+ITL3,TLI54,Enfield,1998,15611
+ITL3,TLI54,Enfield,1999,16347
+ITL3,TLI54,Enfield,2000,16930
+ITL3,TLI54,Enfield,2001,17507
+ITL3,TLI54,Enfield,2002,18091
+ITL3,TLI54,Enfield,2003,19291
+ITL3,TLI54,Enfield,2004,20126
+ITL3,TLI54,Enfield,2005,20839
+ITL3,TLI54,Enfield,2006,21946
+ITL3,TLI54,Enfield,2007,22947
+ITL3,TLI54,Enfield,2008,22479
+ITL3,TLI54,Enfield,2009,20277
+ITL3,TLI54,Enfield,2010,21179
+ITL3,TLI54,Enfield,2011,21205
+ITL3,TLI54,Enfield,2012,22043
+ITL3,TLI54,Enfield,2013,22581
+ITL3,TLI54,Enfield,2014,23368
+ITL3,TLI54,Enfield,2015,24273
+ITL3,TLI54,Enfield,2016,24650
+ITL3,TLI54,Enfield,2017,24728
+ITL3,TLI54,Enfield,2018,26408
+ITL3,TLI54,Enfield,2019,27140
+ITL3,TLI54,Enfield,2020,24588
+ITL3,TLI54,Enfield,2021,27087
+ITL3,TLI54,Enfield,2022,29583
+ITL3,TLI54,Enfield,2023,32146
+ITL3,TLI54,Enfield,2024,33281
+ITL2,TLI6,Outer London - South,1998,17616
+ITL2,TLI6,Outer London - South,1999,18535
+ITL2,TLI6,Outer London - South,2000,19206
+ITL2,TLI6,Outer London - South,2001,19680
+ITL2,TLI6,Outer London - South,2002,20354
+ITL2,TLI6,Outer London - South,2003,21491
+ITL2,TLI6,Outer London - South,2004,22367
+ITL2,TLI6,Outer London - South,2005,23290
+ITL2,TLI6,Outer London - South,2006,24317
+ITL2,TLI6,Outer London - South,2007,25607
+ITL2,TLI6,Outer London - South,2008,25330
+ITL2,TLI6,Outer London - South,2009,23520
+ITL2,TLI6,Outer London - South,2010,23802
+ITL2,TLI6,Outer London - South,2011,24056
+ITL2,TLI6,Outer London - South,2012,24612
+ITL2,TLI6,Outer London - South,2013,24939
+ITL2,TLI6,Outer London - South,2014,26237
+ITL2,TLI6,Outer London - South,2015,26295
+ITL2,TLI6,Outer London - South,2016,27278
+ITL2,TLI6,Outer London - South,2017,27754
+ITL2,TLI6,Outer London - South,2018,28529
+ITL2,TLI6,Outer London - South,2019,28967
+ITL2,TLI6,Outer London - South,2020,26129
+ITL2,TLI6,Outer London - South,2021,27398
+ITL2,TLI6,Outer London - South,2022,30528
+ITL2,TLI6,Outer London - South,2023,32767
+ITL2,TLI6,Outer London - South,2024,34159
+ITL3,TLI61,Bromley,1998,17377
+ITL3,TLI61,Bromley,1999,18249
+ITL3,TLI61,Bromley,2000,18569
+ITL3,TLI61,Bromley,2001,19115
+ITL3,TLI61,Bromley,2002,20131
+ITL3,TLI61,Bromley,2003,21347
+ITL3,TLI61,Bromley,2004,22264
+ITL3,TLI61,Bromley,2005,23089
+ITL3,TLI61,Bromley,2006,24549
+ITL3,TLI61,Bromley,2007,25472
+ITL3,TLI61,Bromley,2008,25080
+ITL3,TLI61,Bromley,2009,23251
+ITL3,TLI61,Bromley,2010,23825
+ITL3,TLI61,Bromley,2011,24296
+ITL3,TLI61,Bromley,2012,24953
+ITL3,TLI61,Bromley,2013,25446
+ITL3,TLI61,Bromley,2014,25497
+ITL3,TLI61,Bromley,2015,25788
+ITL3,TLI61,Bromley,2016,26756
+ITL3,TLI61,Bromley,2017,27498
+ITL3,TLI61,Bromley,2018,27884
+ITL3,TLI61,Bromley,2019,27287
+ITL3,TLI61,Bromley,2020,24692
+ITL3,TLI61,Bromley,2021,25286
+ITL3,TLI61,Bromley,2022,28183
+ITL3,TLI61,Bromley,2023,29786
+ITL3,TLI61,Bromley,2024,30710
+ITL3,TLI62,Croydon,1998,16765
+ITL3,TLI62,Croydon,1999,17722
+ITL3,TLI62,Croydon,2000,18592
+ITL3,TLI62,Croydon,2001,19148
+ITL3,TLI62,Croydon,2002,19676
+ITL3,TLI62,Croydon,2003,20846
+ITL3,TLI62,Croydon,2004,21666
+ITL3,TLI62,Croydon,2005,22698
+ITL3,TLI62,Croydon,2006,23438
+ITL3,TLI62,Croydon,2007,24964
+ITL3,TLI62,Croydon,2008,24489
+ITL3,TLI62,Croydon,2009,23068
+ITL3,TLI62,Croydon,2010,22831
+ITL3,TLI62,Croydon,2011,22639
+ITL3,TLI62,Croydon,2012,23163
+ITL3,TLI62,Croydon,2013,23350
+ITL3,TLI62,Croydon,2014,25244
+ITL3,TLI62,Croydon,2015,25318
+ITL3,TLI62,Croydon,2016,25838
+ITL3,TLI62,Croydon,2017,26525
+ITL3,TLI62,Croydon,2018,28280
+ITL3,TLI62,Croydon,2019,29586
+ITL3,TLI62,Croydon,2020,27311
+ITL3,TLI62,Croydon,2021,29060
+ITL3,TLI62,Croydon,2022,32427
+ITL3,TLI62,Croydon,2023,34174
+ITL3,TLI62,Croydon,2024,35141
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",1998,18316
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",1999,19229
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2000,19968
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2001,20342
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2002,20918
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2003,21990
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2004,22879
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2005,23788
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2006,24750
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2007,26098
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2008,26019
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2009,23966
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2010,24424
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2011,24857
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2012,25375
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2013,25701
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2014,27302
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2015,27219
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2016,28512
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2017,28702
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2018,29052
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2019,29495
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2020,26148
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2021,27478
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2022,30572
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2023,33476
+ITL3,TLI63,"Merton, Kingston upon Thames and Sutton",2024,35405
+ITL2,TLI7,Outer London - West and North West,1998,22031
+ITL2,TLI7,Outer London - West and North West,1999,23246
+ITL2,TLI7,Outer London - West and North West,2000,24274
+ITL2,TLI7,Outer London - West and North West,2001,24719
+ITL2,TLI7,Outer London - West and North West,2002,25377
+ITL2,TLI7,Outer London - West and North West,2003,26515
+ITL2,TLI7,Outer London - West and North West,2004,27203
+ITL2,TLI7,Outer London - West and North West,2005,28055
+ITL2,TLI7,Outer London - West and North West,2006,29456
+ITL2,TLI7,Outer London - West and North West,2007,30785
+ITL2,TLI7,Outer London - West and North West,2008,30672
+ITL2,TLI7,Outer London - West and North West,2009,28326
+ITL2,TLI7,Outer London - West and North West,2010,28945
+ITL2,TLI7,Outer London - West and North West,2011,29484
+ITL2,TLI7,Outer London - West and North West,2012,30662
+ITL2,TLI7,Outer London - West and North West,2013,31881
+ITL2,TLI7,Outer London - West and North West,2014,33888
+ITL2,TLI7,Outer London - West and North West,2015,34819
+ITL2,TLI7,Outer London - West and North West,2016,35594
+ITL2,TLI7,Outer London - West and North West,2017,36107
+ITL2,TLI7,Outer London - West and North West,2018,36493
+ITL2,TLI7,Outer London - West and North West,2019,37028
+ITL2,TLI7,Outer London - West and North West,2020,31172
+ITL2,TLI7,Outer London - West and North West,2021,32517
+ITL2,TLI7,Outer London - West and North West,2022,37299
+ITL2,TLI7,Outer London - West and North West,2023,38858
+ITL2,TLI7,Outer London - West and North West,2024,40409
+ITL3,TLI71,Barnet,1998,15421
+ITL3,TLI71,Barnet,1999,16286
+ITL3,TLI71,Barnet,2000,16784
+ITL3,TLI71,Barnet,2001,17158
+ITL3,TLI71,Barnet,2002,17912
+ITL3,TLI71,Barnet,2003,18886
+ITL3,TLI71,Barnet,2004,19574
+ITL3,TLI71,Barnet,2005,20240
+ITL3,TLI71,Barnet,2006,21375
+ITL3,TLI71,Barnet,2007,22162
+ITL3,TLI71,Barnet,2008,21739
+ITL3,TLI71,Barnet,2009,20227
+ITL3,TLI71,Barnet,2010,20769
+ITL3,TLI71,Barnet,2011,21028
+ITL3,TLI71,Barnet,2012,22224
+ITL3,TLI71,Barnet,2013,22604
+ITL3,TLI71,Barnet,2014,23561
+ITL3,TLI71,Barnet,2015,24126
+ITL3,TLI71,Barnet,2016,24828
+ITL3,TLI71,Barnet,2017,24884
+ITL3,TLI71,Barnet,2018,25607
+ITL3,TLI71,Barnet,2019,25987
+ITL3,TLI71,Barnet,2020,24510
+ITL3,TLI71,Barnet,2021,26724
+ITL3,TLI71,Barnet,2022,30530
+ITL3,TLI71,Barnet,2023,30726
+ITL3,TLI71,Barnet,2024,32422
+ITL3,TLI72,Brent,1998,17468
+ITL3,TLI72,Brent,1999,18838
+ITL3,TLI72,Brent,2000,19453
+ITL3,TLI72,Brent,2001,19652
+ITL3,TLI72,Brent,2002,20376
+ITL3,TLI72,Brent,2003,21267
+ITL3,TLI72,Brent,2004,21778
+ITL3,TLI72,Brent,2005,22748
+ITL3,TLI72,Brent,2006,23683
+ITL3,TLI72,Brent,2007,24203
+ITL3,TLI72,Brent,2008,23533
+ITL3,TLI72,Brent,2009,21500
+ITL3,TLI72,Brent,2010,21861
+ITL3,TLI72,Brent,2011,22055
+ITL3,TLI72,Brent,2012,23516
+ITL3,TLI72,Brent,2013,24307
+ITL3,TLI72,Brent,2014,26007
+ITL3,TLI72,Brent,2015,26958
+ITL3,TLI72,Brent,2016,27811
+ITL3,TLI72,Brent,2017,28052
+ITL3,TLI72,Brent,2018,27837
+ITL3,TLI72,Brent,2019,29037
+ITL3,TLI72,Brent,2020,26742
+ITL3,TLI72,Brent,2021,28417
+ITL3,TLI72,Brent,2022,31841
+ITL3,TLI72,Brent,2023,32388
+ITL3,TLI72,Brent,2024,33587
+ITL3,TLI73,Ealing,1998,17865
+ITL3,TLI73,Ealing,1999,18656
+ITL3,TLI73,Ealing,2000,19334
+ITL3,TLI73,Ealing,2001,19789
+ITL3,TLI73,Ealing,2002,20250
+ITL3,TLI73,Ealing,2003,21317
+ITL3,TLI73,Ealing,2004,21825
+ITL3,TLI73,Ealing,2005,22462
+ITL3,TLI73,Ealing,2006,23479
+ITL3,TLI73,Ealing,2007,24466
+ITL3,TLI73,Ealing,2008,24250
+ITL3,TLI73,Ealing,2009,22233
+ITL3,TLI73,Ealing,2010,22757
+ITL3,TLI73,Ealing,2011,23281
+ITL3,TLI73,Ealing,2012,24655
+ITL3,TLI73,Ealing,2013,25730
+ITL3,TLI73,Ealing,2014,27313
+ITL3,TLI73,Ealing,2015,28134
+ITL3,TLI73,Ealing,2016,29224
+ITL3,TLI73,Ealing,2017,28604
+ITL3,TLI73,Ealing,2018,28741
+ITL3,TLI73,Ealing,2019,28480
+ITL3,TLI73,Ealing,2020,27073
+ITL3,TLI73,Ealing,2021,27671
+ITL3,TLI73,Ealing,2022,30168
+ITL3,TLI73,Ealing,2023,30295
+ITL3,TLI73,Ealing,2024,31727
+ITL3,TLI74,Harrow and Hillingdon,1998,27269
+ITL3,TLI74,Harrow and Hillingdon,1999,28628
+ITL3,TLI74,Harrow and Hillingdon,2000,29741
+ITL3,TLI74,Harrow and Hillingdon,2001,30071
+ITL3,TLI74,Harrow and Hillingdon,2002,30558
+ITL3,TLI74,Harrow and Hillingdon,2003,31999
+ITL3,TLI74,Harrow and Hillingdon,2004,32968
+ITL3,TLI74,Harrow and Hillingdon,2005,33632
+ITL3,TLI74,Harrow and Hillingdon,2006,34222
+ITL3,TLI74,Harrow and Hillingdon,2007,35549
+ITL3,TLI74,Harrow and Hillingdon,2008,34970
+ITL3,TLI74,Harrow and Hillingdon,2009,31508
+ITL3,TLI74,Harrow and Hillingdon,2010,32580
+ITL3,TLI74,Harrow and Hillingdon,2011,33645
+ITL3,TLI74,Harrow and Hillingdon,2012,34059
+ITL3,TLI74,Harrow and Hillingdon,2013,35201
+ITL3,TLI74,Harrow and Hillingdon,2014,37818
+ITL3,TLI74,Harrow and Hillingdon,2015,38001
+ITL3,TLI74,Harrow and Hillingdon,2016,37179
+ITL3,TLI74,Harrow and Hillingdon,2017,38488
+ITL3,TLI74,Harrow and Hillingdon,2018,38923
+ITL3,TLI74,Harrow and Hillingdon,2019,39056
+ITL3,TLI74,Harrow and Hillingdon,2020,30489
+ITL3,TLI74,Harrow and Hillingdon,2021,31901
+ITL3,TLI74,Harrow and Hillingdon,2022,37217
+ITL3,TLI74,Harrow and Hillingdon,2023,39316
+ITL3,TLI74,Harrow and Hillingdon,2024,41599
+ITL3,TLI75,Hounslow and Richmond upon Thames,1998,27523
+ITL3,TLI75,Hounslow and Richmond upon Thames,1999,29134
+ITL3,TLI75,Hounslow and Richmond upon Thames,2000,31133
+ITL3,TLI75,Hounslow and Richmond upon Thames,2001,32039
+ITL3,TLI75,Hounslow and Richmond upon Thames,2002,32891
+ITL3,TLI75,Hounslow and Richmond upon Thames,2003,33965
+ITL3,TLI75,Hounslow and Richmond upon Thames,2004,34507
+ITL3,TLI75,Hounslow and Richmond upon Thames,2005,35733
+ITL3,TLI75,Hounslow and Richmond upon Thames,2006,38895
+ITL3,TLI75,Hounslow and Richmond upon Thames,2007,41515
+ITL3,TLI75,Hounslow and Richmond upon Thames,2008,42739
+ITL3,TLI75,Hounslow and Richmond upon Thames,2009,40619
+ITL3,TLI75,Hounslow and Richmond upon Thames,2010,41015
+ITL3,TLI75,Hounslow and Richmond upon Thames,2011,41464
+ITL3,TLI75,Hounslow and Richmond upon Thames,2012,43147
+ITL3,TLI75,Hounslow and Richmond upon Thames,2013,45558
+ITL3,TLI75,Hounslow and Richmond upon Thames,2014,48212
+ITL3,TLI75,Hounslow and Richmond upon Thames,2015,50416
+ITL3,TLI75,Hounslow and Richmond upon Thames,2016,52847
+ITL3,TLI75,Hounslow and Richmond upon Thames,2017,53815
+ITL3,TLI75,Hounslow and Richmond upon Thames,2018,54457
+ITL3,TLI75,Hounslow and Richmond upon Thames,2019,55635
+ITL3,TLI75,Hounslow and Richmond upon Thames,2020,43529
+ITL3,TLI75,Hounslow and Richmond upon Thames,2021,44450
+ITL3,TLI75,Hounslow and Richmond upon Thames,2022,52149
+ITL3,TLI75,Hounslow and Richmond upon Thames,2023,56100
+ITL3,TLI75,Hounslow and Richmond upon Thames,2024,57100
+ITL1,TLJ,South East,1998,19111
+ITL1,TLJ,South East,1999,19906
+ITL1,TLJ,South East,2000,20800
+ITL1,TLJ,South East,2001,21492
+ITL1,TLJ,South East,2002,22346
+ITL1,TLJ,South East,2003,23336
+ITL1,TLJ,South East,2004,24016
+ITL1,TLJ,South East,2005,25041
+ITL1,TLJ,South East,2006,25977
+ITL1,TLJ,South East,2007,26905
+ITL1,TLJ,South East,2008,27965
+ITL1,TLJ,South East,2009,27151
+ITL1,TLJ,South East,2010,27786
+ITL1,TLJ,South East,2011,28470
+ITL1,TLJ,South East,2012,29230
+ITL1,TLJ,South East,2013,30059
+ITL1,TLJ,South East,2014,31154
+ITL1,TLJ,South East,2015,32019
+ITL1,TLJ,South East,2016,32587
+ITL1,TLJ,South East,2017,33652
+ITL1,TLJ,South East,2018,34646
+ITL1,TLJ,South East,2019,36356
+ITL1,TLJ,South East,2020,35210
+ITL1,TLJ,South East,2021,36956
+ITL1,TLJ,South East,2022,39217
+ITL1,TLJ,South East,2023,41557
+ITL1,TLJ,South East,2024,43178
+ITL1,TLK,South West,1998,15491
+ITL1,TLK,South West,1999,16179
+ITL1,TLK,South West,2000,16808
+ITL1,TLK,South West,2001,17588
+ITL1,TLK,South West,2002,18233
+ITL1,TLK,South West,2003,19107
+ITL1,TLK,South West,2004,20059
+ITL1,TLK,South West,2005,20809
+ITL1,TLK,South West,2006,21662
+ITL1,TLK,South West,2007,22356
+ITL1,TLK,South West,2008,23132
+ITL1,TLK,South West,2009,22605
+ITL1,TLK,South West,2010,23347
+ITL1,TLK,South West,2011,23671
+ITL1,TLK,South West,2012,24225
+ITL1,TLK,South West,2013,24819
+ITL1,TLK,South West,2014,25917
+ITL1,TLK,South West,2015,26219
+ITL1,TLK,South West,2016,26922
+ITL1,TLK,South West,2017,28078
+ITL1,TLK,South West,2018,28795
+ITL1,TLK,South West,2019,29816
+ITL1,TLK,South West,2020,28097
+ITL1,TLK,South West,2021,31405
+ITL1,TLK,South West,2022,34098
+ITL1,TLK,South West,2023,36365
+ITL1,TLK,South West,2024,37769
+ITL1,TLL,Wales,1998,12839
+ITL1,TLL,Wales,1999,13174
+ITL1,TLL,Wales,2000,13750
+ITL1,TLL,Wales,2001,14194
+ITL1,TLL,Wales,2002,14727
+ITL1,TLL,Wales,2003,15598
+ITL1,TLL,Wales,2004,16440
+ITL1,TLL,Wales,2005,17118
+ITL1,TLL,Wales,2006,17940
+ITL1,TLL,Wales,2007,18556
+ITL1,TLL,Wales,2008,18613
+ITL1,TLL,Wales,2009,18235
+ITL1,TLL,Wales,2010,18776
+ITL1,TLL,Wales,2011,19566
+ITL1,TLL,Wales,2012,20178
+ITL1,TLL,Wales,2013,20946
+ITL1,TLL,Wales,2014,21559
+ITL1,TLL,Wales,2015,22187
+ITL1,TLL,Wales,2016,23011
+ITL1,TLL,Wales,2017,23807
+ITL1,TLL,Wales,2018,24697
+ITL1,TLL,Wales,2019,25794
+ITL1,TLL,Wales,2020,24079
+ITL1,TLL,Wales,2021,25803
+ITL1,TLL,Wales,2022,28277
+ITL1,TLL,Wales,2023,30340
+ITL1,TLL,Wales,2024,31484
+ITL1,TLM,Scotland,1998,15449
+ITL1,TLM,Scotland,1999,15782
+ITL1,TLM,Scotland,2000,16469
+ITL1,TLM,Scotland,2001,17401
+ITL1,TLM,Scotland,2002,18059
+ITL1,TLM,Scotland,2003,19105
+ITL1,TLM,Scotland,2004,20303
+ITL1,TLM,Scotland,2005,21384
+ITL1,TLM,Scotland,2006,22754
+ITL1,TLM,Scotland,2007,23573
+ITL1,TLM,Scotland,2008,24391
+ITL1,TLM,Scotland,2009,23995
+ITL1,TLM,Scotland,2010,24158
+ITL1,TLM,Scotland,2011,24820
+ITL1,TLM,Scotland,2012,25543
+ITL1,TLM,Scotland,2013,26660
+ITL1,TLM,Scotland,2014,27879
+ITL1,TLM,Scotland,2015,28086
+ITL1,TLM,Scotland,2016,28441
+ITL1,TLM,Scotland,2017,29772
+ITL1,TLM,Scotland,2018,30467
+ITL1,TLM,Scotland,2019,31557
+ITL1,TLM,Scotland,2020,29669
+ITL1,TLM,Scotland,2021,32344
+ITL1,TLM,Scotland,2022,35368
+ITL1,TLM,Scotland,2023,37813
+ITL1,TLM,Scotland,2024,39441
+ITL1,TLN,Northern Ireland,1998,13394
+ITL1,TLN,Northern Ireland,1999,14179
+ITL1,TLN,Northern Ireland,2000,15195
+ITL1,TLN,Northern Ireland,2001,15822
+ITL1,TLN,Northern Ireland,2002,16247
+ITL1,TLN,Northern Ireland,2003,17402
+ITL1,TLN,Northern Ireland,2004,18146
+ITL1,TLN,Northern Ireland,2005,19079
+ITL1,TLN,Northern Ireland,2006,20079
+ITL1,TLN,Northern Ireland,2007,20687
+ITL1,TLN,Northern Ireland,2008,20664
+ITL1,TLN,Northern Ireland,2009,20034
+ITL1,TLN,Northern Ireland,2010,20072
+ITL1,TLN,Northern Ireland,2011,20690
+ITL1,TLN,Northern Ireland,2012,21292
+ITL1,TLN,Northern Ireland,2013,21857
+ITL1,TLN,Northern Ireland,2014,22436
+ITL1,TLN,Northern Ireland,2015,23044
+ITL1,TLN,Northern Ireland,2016,24140
+ITL1,TLN,Northern Ireland,2017,24979
+ITL1,TLN,Northern Ireland,2018,25542
+ITL1,TLN,Northern Ireland,2019,26704
+ITL1,TLN,Northern Ireland,2020,25365
+ITL1,TLN,Northern Ireland,2021,28450
+ITL1,TLN,Northern Ireland,2022,31151
+ITL1,TLN,Northern Ireland,2023,33724
+ITL1,TLN,Northern Ireland,2024,35108
